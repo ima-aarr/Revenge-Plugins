@@ -1,0 +1,61 @@
+{
+  "name": "My Glass Theme",
+  "description": "背景画像+半透明UI",
+  "authors": [
+    {
+      "name": "ima-aarr",
+      "id": "0"
+    }
+  ],
+  "spec": 2,
+  "semanticColors": {
+    "BACKGROUND_PRIMARY": [
+      "#111218CC"
+    ],
+    "BACKGROUND_SECONDARY": [
+      "#16171FCC"
+    ],
+    "BACKGROUND_SECONDARY_ALT": [
+      "#1B1C26CC"
+    ],
+    "BACKGROUND_TERTIARY": [
+      "#0B0C10CC"
+    ],
+    "BACKGROUND_BASE_LOW": [
+      "#111218CC"
+    ],
+    "BACKGROUND_BASE_LOWER": [
+      "#16171FCC"
+    ],
+    "BACKGROUND_BASE_LOWEST": [
+      "#0B0C10CC"
+    ],
+    "BACKGROUND_SURFACE_HIGH": [
+      "#1F202BE6"
+    ],
+    "BACKGROUND_SURFACE_HIGHER": [
+      "#262735E6"
+    ],
+    "BACKGROUND_FLOATING": [
+      "#1F202BE6"
+    ],
+    "CHANNELTEXTAREA_BACKGROUND": [
+      "#1F202B99"
+    ],
+    "TEXT_NORMAL": [
+      "#F2F3F8"
+    ],
+    "TEXT_DEFAULT": [
+      "#F2F3F8"
+    ],
+    "TEXT_MUTED": [
+      "#A9ACBD"
+    ]
+  },
+  "rawColors": {},
+  "background": {
+    "url": "https://raw.githubusercontent.com/ima-aarr/Revenge-Plugins/glass-theme/themes/background.jpg",
+    "blur": 0,
+    "alpha": 0.4
+  }
+}
